@@ -85,6 +85,7 @@ async function githubPut(env,path,content,message){
   method:'PUT',
   headers:{
    Authorization:'Bearer '+env.GITHUB_TOKEN,
+   'User-Agent':'SUK-Admin-Panel',
    Accept:'application/vnd.github+json',
    'X-GitHub-Api-Version':'2022-11-28',
    'Content-Type':'application/json'
